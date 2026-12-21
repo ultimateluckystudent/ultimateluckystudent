@@ -3,6 +3,9 @@
 ${{\color{#BCBF82}\texttt{Pony Town's Lucien Lachance ! <3  }}}$ 
   ${{\color{#BCBF82}\texttt{ |  }}}$ 
   @pt-hall-of-media 
+    ${{\color{#4F8F7F}\texttt{   Pony Town's Nagito Komaeda ! <3  }}}$ 
+        ${{\color{#4F8F7F}\texttt{ |  }}}$ 
+        @pt-everypony
 <h3 align="center"><img align="center" src="https://64.media.tumblr.com/73c843292ce5577e3ebdb0fd9b707efe/2ddaba6708393a31-8c/s640x960/0bda9016db8be1993144297f52a075707f79931a.pnj" height="100px" alt="hi"
 />${{\color{#4f4a3f}\texttt{“ Sorry, no time to talk! I have to deliver these copies of the Black Horse Courier! Here's one of the latest! "}}}$ </p>
 
